@@ -68,11 +68,6 @@ print("---Dictionary of Students---")
 for email, student in student_dict.items():
     print(f"Email: {email}, Name: {student.name}")
     
-   
-    
-    # unique_grades = {grade for student in student_list for grade in student.grades} 
-    # print(f"Unique Grades: {sorted(unique_grades)}")
-    # print(unique_grades)
     
 for student in student_list:
     if student.grades:       

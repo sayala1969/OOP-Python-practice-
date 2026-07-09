@@ -1,6 +1,6 @@
 class Student:
     
-    def __init__(self, name: str, email: str, grades: int):
+    def __init__(self, name: str, email: str, grades: list[int]):
         
         self.name = name
         self.email = email

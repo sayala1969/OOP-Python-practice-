@@ -73,6 +73,12 @@ for student in student_list:
     if student.grades:       
         student.grades.pop()
         
+for student in student_list:
+    if student.grades:
+        first_grade = student.grades[0]
+        last_grade = student.grades[-1]
+        print(f"{student.name}: First={first_grade}, Last={last_grade}")
+        
 count = 0
 
 
